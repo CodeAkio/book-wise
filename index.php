@@ -1,7 +1,9 @@
 <?php
-require_once 'data.php';
+$controller = 'index';
+if (isset($_SERVER['PATH_INFO'])) {
+    $controller = str_replace('/', '', $_SERVER['PATH_INFO']);
+}
 
-$view = "index";
-require_once 'views/template/app.php';
+require_once "controllers/{$controller}.controller.php";
 ?>
 
