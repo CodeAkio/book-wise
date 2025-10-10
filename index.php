@@ -38,13 +38,14 @@
             <button type="submit">🔎</button>
         </form>
 
-        <section class="space-y-4">
+        <!-- Book List -->
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             <!-- Book Card -->
-            <div class="w-1/3 p-2 border-stone-800 border-2 bg-stone-900 rounded">
+            <div class="p-2 border-stone-800 border-2 bg-stone-900 rounded">
                 <div class="flex">
                     <div class="w-1/3">imagem</div>
                     <div>
-                        <div class="font-semibold">titulo</div>
+                        <a href="/book.php?" class="font-semibold hover:underline">titulo</a>
                         <div class="text-xs italic">autor</div>
                         <div class="text-xs italic">⭐⭐⭐⭐⭐(3 avaliações)</div>
                     </div>
