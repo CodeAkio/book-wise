@@ -1,6 +1,9 @@
 <?php
 
-function view($view) {
+function view($view, $data = null) {
+    foreach ($data as $key => $value) {
+        $$key = $value;
+    }
     require_once "views/template/app.php";
 }
 
